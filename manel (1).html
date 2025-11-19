@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lista Completa - 10 Questões (HTML com link para script.js)</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; max-width: 900px; margin: auto; }
+        button { padding: 10px 20px; font-size: 15px; cursor: pointer; margin-top: 10px; }
+        input { padding: 7px; font-size: 15px; margin-top: 5px; display: block; }
+        .questao { border: 1px solid #ccc; padding: 15px; margin-bottom: 20px; border-radius: 8px; }
+        h1 { text-align: center; }
+    </style>
+</head>
+<body>
+    <h1>Atividade Prática - JavaScript (HTML)</h1>
+
+   
+    <div class="questao">
+        <h2>Questão 1: Converter metros para centímetros</h2>
+        <input type="number" id="q1_metros" placeholder="Metros" />
+        <button onclick="q1()">Converter</button>
+        <p id="q1_result"></p>
+    </div>
+
+  
+    <div class="questao">
+        <h2>Questão 2: Área de um quadrado</h2>
+        <input type="number" id="q2_lado" placeholder="Lado do quadrado" />
+        <button onclick="q2()">Calcular área</button>
+        <p id="q2_result"></p>
+    </div>
+
+   
+    <div class="questao">
+        <h2>Questão 3: Salário mensal</h2>
+        <input type="number" id="q3_valorHora" placeholder="Quanto ganha por hora" />
+        <input type="number" id="q3_horas" placeholder="Horas trabalhadas no mês" />
+        <button onclick="q3()">Calcular salário</button>
+        <p id="q3_result"></p>
+    </div>
+
+    
+    <div class="questao">
+        <h2>Questão 4: Fahrenheit → Celsius</h2>
+        <input type="number" id="q4_f" placeholder="Temperatura em °F" />
+        <button onclick="q4()">Converter</button>
+        <p id="q4_result"></p>
+    </div>
+
+
+    <div class="questao">
+        <h2>Questão 5: Operações com números</h2>
+        <input type="number" id="q5_n1" placeholder="1º inteiro" />
+        <input type="number" id="q5_n2" placeholder="2º inteiro" />
+        <input type="number" id="q5_real" placeholder="Número real" />
+        <button onclick="q5()">Calcular</button>
+        <pre id="q5_result" style="white-space: pre-wrap;"></pre>
+    </div>
+
+    
+    <div class="questao">
+        <h2>Questão 6: Peso ideal</h2>
+        <input type="number" id="q6_altura" placeholder="Altura em cm" />
+        <button onclick="q6()">Calcular peso ideal</button>
+        <p id="q6_result"></p>
+    </div>
+
+   
+    <div class="questao">
+        <h2>Questão 7: Celsius → Fahrenheit</h2>
+        <input type="number" id="q7_c" placeholder="Temperatura em °C" />
+        <button onclick="q7()">Converter</button>
+        <p id="q7_result"></p>
+    </div>
+
+    
+    <div class="questao">
+        <h2>Questão 8: Área de um círculo</h2>
+        <input type="number" id="q8_raio" placeholder="Raio" />
+        <button onclick="q8()">Calcular área</button>
+        <p id="q8_result"></p>
+    </div>
+
+   
+    <div class="questao">
+        <h2>Questão 9: Média de 4 notas</h2>
+        <input type="number" id="q9_n1" placeholder="Nota 1" />
+        <input type="number" id="q9_n2" placeholder="Nota 2" />
+        <input type="number" id="q9_n3" placeholder="Nota 3" />
+        <input type="number" id="q9_n4" placeholder="Nota 4" />
+        <button onclick="q9()">Calcular média</button>
+        <p id="q9_result"></p>
+    </div>
+
+  
+    <div class="questao">
+        <h2>Questão 10: Soma de dois números</h2>
+        <input type="number" id="q10_a" placeholder="Número 1" />
+        <input type="number" id="q10_b" placeholder="Número 2" />
+        <button onclick="q10()">Somar</button>
+        <p id="q10_result"></p>
+    </div>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
